@@ -13,3 +13,9 @@ Pobierz plik Radiozaur.exe z Releases.
 Upewnij się, że w systemie jest dostępny mpv.exe (można pobrać z https://mpv.io/).
 Umieść mpv.exe w tym samym katalogu co Radiozaur.exe.
 Uruchom Radiozaur.exe.
+
+#### 3. Kompilacja własna (za pomocą Nuitka)
+Możesz samodzielnie zbudować plik EXE:
+nuitka --onefile --enable-plugin=tk-inter --windows-icon-from-ico=radiozaur.ico --windows-console-mode=disable radiozaur.py
+
+
