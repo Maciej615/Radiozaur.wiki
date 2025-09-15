@@ -2,8 +2,7 @@
 
 ## 📙 Funkcje
 
-```markdown
-# ✨ Funkcje Radiozaura
+## ✨ Funkcje Radiozaura
 
 - 🎶 Odtwarzanie stacji radiowych przy użyciu mpv  
 - 📻 Kilkanaście wbudowanych stacji startowych  
