@@ -1,5 +1,7 @@
-📙 Funkcje
-✨ Funkcje Radiozaura
+##📙 Funkcje
+
+##✨ Funkcje Radiozaura
+
 🎶 Odtwarzanie stacji radiowych przy użyciu mpv
 📻 Trzy wbudowane stacje startowe
 🔎 Wyszukiwanie nowych stacji
