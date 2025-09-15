@@ -1,11 +1,15 @@
+# ❓ FAQ – Najczęstsze pytania
+
+### 1. Nie działa odtwarzanie
+Sprawdź, czy w katalogu aplikacji znajduje się `mpv.exe`.  
+Radiozaur korzysta z odtwarzacza MPV jako backendu.
+
 ---
 
-## 📙 Funkcje
+### 2. Czy działa na Linux/Mac/Android?
+Tak, w wersji źródłowej (Python). Potrzebny jest tylko zainstalowany `mpv`.
 
-## ✨ Funkcje Radiozaura
+---
 
-- 🎶 Odtwarzanie stacji radiowych przy użyciu mpv  
-- 📻 Trzy wbudowane stacje startowe  
-- 🔎 Wyszukiwanie nowych stacji    
-- 🎨 Lekki interfejs Tkinter z motywem ttkbootstrap  
-- 💾 Zapis konfiguracji (ścieżka do mpv)  
+### 3. Dlaczego exe jest tak duże?
+Nuitka pakuje cały interpreter Pythona i biblioteki w jeden plik, dlatego exe ma kilkadziesiąt MB.
