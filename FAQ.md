@@ -5,8 +5,7 @@
 ## ✨ Funkcje Radiozaura
 
 - 🎶 Odtwarzanie stacji radiowych przy użyciu mpv  
-- 📻 Kilkanaście wbudowanych stacji startowych  
-- 🔎 Wyszukiwanie i dodawanie nowych stacji  
-- ⭐ Obsługa listy ulubionych stacji  
+- 📻 Trzy wbudowane stacje startowe  
+- 🔎 Wyszukiwanie nowych stacji    
 - 🎨 Lekki interfejs Tkinter z motywem ttkbootstrap  
-- 💾 Zapis konfiguracji (ścieżka do mpv, lista ulubionych)  
+- 💾 Zapis konfiguracji (ścieżka do mpv)  
