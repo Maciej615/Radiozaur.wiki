@@ -1,7 +1,7 @@
 # 📜 Licencja
 
 Radiozaur – odtwarzacz internetowych stacji radiowych  
-Autor: Maciek  
+Autor: Maciej 
 
 Projekt dostępny na licencji: **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**  
 
